@@ -5,8 +5,8 @@
   "Categories": [
     "Items.Weapons"
   ],
-  "Model": "Resources/LaspistolV2.blockymodel",
-  "Texture": "Resources/Laspistol_TextureUnshaded.png",
+  "Model": "Resources/Laspistol.blockymodel",
+  "Texture": "Resources/Laspistol_Texture.png",
   "Icon": "Icons/ItemsGenerated/Weapon_Handgun.png",
   "PlayerAnimationsId": "Handgun",
   "Interactions": {
@@ -93,5 +93,5 @@
     ]
   },
   "Weapon": {},
-  "Scale": 2
+  "Scale": 1.5
 }

@@ -21,7 +21,7 @@
                   {
                     "Type": "ChangeStat",
                     "StatModifiers": {
-                      "Ammo": -30
+                      "Ammo": 30
                     }
                   }
                 ]
@@ -32,7 +32,7 @@
                     "Type": "ModifyInventory",
                     "ItemToAdd": {
                       "Id": "Autogun_Magazine",
-                      "Quantity": 30
+                      "Quantity": -30
                     },
                     "AdjustHeldItemDurability": 0
                   }

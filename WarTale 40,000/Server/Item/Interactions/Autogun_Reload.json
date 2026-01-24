@@ -8,7 +8,7 @@
         {
           "Type": "StatsCondition",
           "Costs": {
-            "Ammo": 30
+            "Ammo": -30
           },
           "Next": {
             "Type": "Parallel",
@@ -18,7 +18,7 @@
                   {
                     "Type": "ChangeStat",
                     "StatModifiers": {
-                      "Ammo": -30
+                      "Ammo": 30
                     }
                   }
                 ]

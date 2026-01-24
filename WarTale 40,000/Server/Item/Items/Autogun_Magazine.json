@@ -53,8 +53,8 @@
       -1
     ]
   },
-  "Model": "Resources/Autogun_Magazine_Test.blockymodel",
-  "Texture": "Resources/Laspistol_TextureNoShading.png",
+  "Model": "Resources/AutogunMagazine.blockymodel",
+  "Texture": "Resources/AutogunMagazine_Texture.png",
   "Icon": "Icons/Items/EditorTools/Smooth.png",
   "MaxStack": 999,
   "Tags": {

@@ -1,7 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "Autogun",
-    "Description": "server.items.Weapon_AK47.description"
+    "Name": "server.items.Weapon_HandmadeRifle.name",
+    "Description": "server.items.Weapon_HandmadeRifle.description"
   },
   "Categories": [
     "Items.Weapons"
@@ -31,7 +31,7 @@
     "Primary": {
       "Cooldown": {
         "Id": "Shoot",
-        "Cooldown": 0.16
+        "Cooldown": 0.18
       },
       "Interactions": [
         {
@@ -56,33 +56,7 @@
             "HorizontalSpeedMultiplier": 0,
             "RunTime": 0
           },
-          "HorizontalSpeedMultiplier": 1,
-          "Interactions": [
-            {
-              "Type": "StatsCondition",
-              "Rules": {},
-              "Costs": {
-                "Ammo": 1
-              },
-              "Failed": {
-                "Parent": "Gun_Shoot_Fail"
-              },
-              "LessThan": false,
-              "Next": {
-                "Type": "ChangeStat",
-                "StatModifiers": {
-                  "Ammo": -1
-                },
-                "Next": {
-                  "Type": "Replace",
-                  "Var": "Shot_Fired"
-                },
-                "HorizontalSpeedMultiplier": 0,
-                "RunTime": 0
-              },
-              "HorizontalSpeedMultiplier": 1
-            }
-          ]
+          "HorizontalSpeedMultiplier": 1
         }
       ],
       "Tags": {
@@ -98,7 +72,7 @@
         "Cooldown": 0.25
       },
       "Interactions": [
-        "Autogun_ReloadSwap"
+        "Autogun_Reload"
       ]
     },
     "SwapTo": {
@@ -144,7 +118,7 @@
           "DamageCalculator": {
             "Type": "Dps",
             "BaseDamage": {
-              "Physical": 10
+              "Physical": 5
             },
             "RandomPercentageModifier": 0.1
           },
@@ -161,7 +135,7 @@
           "Next": {
             "Type": "LaunchProjectile",
             "RunTime": 0,
-            "ProjectileId": "GunPvP_Handgun_Bullet",
+            "ProjectileId": "Gun_Bullet_Light01",
             "HorizontalSpeedMultiplier": 1
           },
           "Effects": {
@@ -183,7 +157,7 @@
             "WorldSoundEventId": "SFX_Rifle_Fire"
           },
           "RunTime": 0,
-          "HorizontalSpeedMultiplier": 1
+          "HorizontalSpeedMultiplier": 0
         }
       ]
     },
@@ -198,7 +172,7 @@
             "WorldSoundEventId": "SFX_Hand_Crossbow_T2_Reload_Start",
             "ClearSoundEventOnFinish": true
           },
-          "RunTime": 1.45,
+          "RunTime": 1.6,
           "HorizontalSpeedMultiplier": 0.7,
           "Next": {
             "Type": "Serial",
@@ -235,66 +209,52 @@
                       "Type": "ModifyInventory",
                       "ItemToRemove": {
                         "Id": "Autogun_Magazine",
-                        "Quantity": 1
+                        "Quantity": 20
                       },
                       "Next": {
                         "Type": "ChangeStat",
                         "Entity": "User",
                         "StatModifiers": {
-                          "Ammo": 30
+                          "Ammo": 20
                         }
                       },
                       "Failed": {
                         "Type": "ModifyInventory",
                         "ItemToRemove": {
                           "Id": "Autogun_Magazine",
-                          "Quantity": 15
+                          "Quantity": 10
                         },
                         "Next": {
                           "Type": "ChangeStat",
                           "Entity": "User",
                           "StatModifiers": {
-                            "Ammo": 15
+                            "Ammo": 5
                           }
                         },
                         "Failed": {
                           "Type": "ModifyInventory",
                           "ItemToRemove": {
                             "Id": "Autogun_Magazine",
-                            "Quantity": 10
+                            "Quantity": 5
                           },
                           "Next": {
                             "Type": "ChangeStat",
                             "Entity": "User",
                             "StatModifiers": {
-                              "Ammo": 10
+                              "Ammo": 5
                             }
                           },
                           "Failed": {
                             "Type": "ModifyInventory",
                             "ItemToRemove": {
                               "Id": "Autogun_Magazine",
-                              "Quantity": 5
+                              "Quantity": 1
                             },
                             "Next": {
                               "Type": "ChangeStat",
                               "Entity": "User",
                               "StatModifiers": {
-                                "Ammo": 5
-                              }
-                            },
-                            "Failed": {
-                              "Type": "ModifyInventory",
-                              "ItemToRemove": {
-                                "Id": "Autogun_Magazine",
-                                "Quantity": 1
-                              },
-                              "Next": {
-                                "Type": "ChangeStat",
-                                "Entity": "User",
-                                "StatModifiers": {
-                                  "Ammo": 1
-                                }
+                                "Ammo": 1
                               }
                             }
                           }
@@ -328,7 +288,7 @@
     }
   },
   "IconProperties": {
-    "Scale": 0.35,
+    "Scale": 0.4,
     "Rotation": [
       326,
       90,
@@ -339,9 +299,9 @@
       -29
     ]
   },
-  "Texture": "Resources/Autogun_AgripinaNoShading.png",
+  "Texture": "Resources/AutogunAgripina_Texture.png",
   "Icon": "Icons/ItemsGenerated/Weapon_Assault_Rifle.png",
-  "Quality": "Rare",
+  "Quality": "Uncommon",
   "Tags": {
     "Type": [
       "Weapon"
@@ -351,7 +311,7 @@
     "StatModifiers": {
       "Ammo": [
         {
-          "Amount": 25,
+          "Amount": 20,
           "CalculationType": "Additive"
         }
       ]
@@ -365,7 +325,7 @@
     "Input": [
       {
         "ItemId": "Ingredient_Fabric_Scrap_Linen",
-        "Quantity": 5
+        "Quantity": 10
       },
       {
         "ItemId": "Ingredient_Leather_Medium",
@@ -373,11 +333,7 @@
       },
       {
         "ItemId": "Ingredient_Bar_Iron",
-        "Quantity": 25
-      },
-      {
-        "ItemId": "Ingredient_Bar_Adamantite",
-        "Quantity": 10
+        "Quantity": 35
       }
     ],
     "BenchRequirement": [
@@ -411,5 +367,5 @@
   "MaxDurability": 80,
   "DurabilityLossOnHit": 0.28,
   "UsePlayerAnimations": false,
-  "Model": "Resources/Autogun_AgripinaV2Finished.blockymodel"
+  "Model": "Resources/Autogun_AgripinV230.blockymodel"
 }

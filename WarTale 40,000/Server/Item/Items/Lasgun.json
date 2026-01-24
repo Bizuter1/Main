@@ -5,7 +5,7 @@
   "Categories": [
     "Items.Weapons"
   ],
-  "Model": "Resources/Lasgun_Kantrael3final.blockymodel",
+  "Model": "Resources/LasgunKantrael.blockymodel",
   "PlayerAnimationsId": {
     "Parent": "Rifle",
     "Animations": {
@@ -80,7 +80,7 @@
           "DamageCalculator": {
             "Type": "Dps",
             "BaseDamage": {
-              "Physical": 5
+              "Physical": 10
             },
             "RandomPercentageModifier": 0.1
           },
@@ -103,7 +103,7 @@
       0
     ]
   },
-  "Texture": "Resources/LasgunKantraelFinished.png",
+  "Texture": "Resources/LasgunKantrael_Texture.png",
   "Icon": "Icons/ItemsGenerated/Weapon_Assault_Rifle.png",
   "Quality": "Technical",
   "Tags": {
